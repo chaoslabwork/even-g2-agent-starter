@@ -1,0 +1,33 @@
+{
+  "layout": "layout.json",
+  "config": {},
+  "defaultData": {
+    "config": {},
+    "response": {
+      "memos_text": "(No memos)",
+      "status_summary": "Loading status..."
+    }
+  },
+  "bindings": {
+    "card_title": {
+      "from": "data.title"
+    },
+    "expanded_title": {
+      "from": "data.title"
+    },
+    "expanded_details": {
+      "from": "data.details"
+    }
+  },
+  "data": {
+    "endpoint": "https://<YOUR_FUNNEL_DOMAIN>.ts.net/v1/widget?token=<WIDGET_TOKEN>",
+    "interval": 60,
+    "request": {
+      "method": "GET"
+    },
+    "responseMap": {
+      "title": "$.memos_text",
+      "details": "$.status_summary"
+    }
+  }
+}

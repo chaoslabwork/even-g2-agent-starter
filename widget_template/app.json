@@ -1,0 +1,19 @@
+{
+  "package_id": "com.example.g2.memo.widget",
+  "edition": "202601",
+  "name": "G2 Memo & Status",
+  "version": "0.1.0",
+  "min_app_version": "0.1.0",
+  "min_sdk_version": "0.1.0",
+  "tagline": "PC Custom Agent memos & status",
+  "description": "Display memos and status summary from a local OpenAI-compatible Custom Agent",
+  "author": "<YOUR_HANDLE>",
+  "entrypoint": "index.html",
+  "supported_languages": ["ja", "en"],
+  "permissions": [
+    {
+      "name": "network",
+      "desc": "Fetch read-only widget JSON from Tailscale Funnel endpoint"
+    }
+  ]
+}
