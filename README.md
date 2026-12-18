@@ -39,4 +39,4 @@ Provided "AS IS" under the MIT License without warranty of any kind. Always veri
 Need a custom variation of this tool, or want to turn your own Python script into a safe, non-destructive Windows GUI `.exe` (with Dry-Run mode, automatic backups, and SHA-256 verification)?
 
 - **Scope:** Local-only Python fixes, Dry-Run batch file/CSV tools, and PyInstaller GUI `.exe` packaging (one-time fixed fee, developed with anonymized dummy data only).
-- **[Submit a Custom Tool Request (Google Form)](https://forms.gle/yQUyNP86AiFNvx8HA)** *(typical reply within 24–48 hours)*
+- **[Submit a Custom Tool Request (Google Form)](https://forms.gle/yQUyNP86AiFNvx8HA)** *(Form is in Japanese — browser translation & English inquiries welcome; typical reply within 24–48 hours)*
